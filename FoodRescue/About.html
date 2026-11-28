@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | FoodRescue</title>
+
+    <!-- Font: Gloock (judul) + Poppins (isi) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Global.css">
+</head>
+<body>
+
+    <!-- HEADER (sama di semua halaman) -->
+    <header class="site-header">
+        <a class="site-brand" href="Home.html" aria-label="FoodRescue home">
+            <img src="Assets/Logo.png" alt="FoodRescue">
+        </a>
+
+        <nav class="site-navigation" aria-label="Main navigation">
+            <a href="Home.html">Home</a>
+            <a href="FoodWaste.html">Food Waste</a>
+            <a href="Guide.html">Guide</a>
+            <a href="TakeAction.html">Take Action</a>
+            <a href="About.html" class="is-active" aria-current="page">About</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="about-hero">
+        <div class="about-hero-content">
+            <p class="about-eyebrow">ABOUT FOODRESCUE</p>
+            <h1>Together for a <span>Sustainable Future</span></h1>
+            <p class="about-hero-description">
+                A student-driven initiative to reduce food waste and build
+                more responsible food consumption habits for a better and
+                more sustainable world.
+            </p>
+        </div>
+
+        <div class="about-hero-image">
+            <img src="Assets/Leaf.png" alt="">
+        </div>
+    </section>
+
+    <main>
+        <!-- ABOUT, VISION AND MISSION -->
+        <section class="about-panel about-introduction">
+            <div class="about-section-title">
+                <img class="leaf-mark" src="Assets/Leaf.png" alt="">
+                <h2>About FoodRescue</h2>
+            </div>
+
+            <div class="about-intro-grid">
+                <p class="about-description">
+                    FoodRescue is an educational website that provides
+                    knowledge, practical guidance, and real actions to raise
+                    awareness about food waste, especially among university
+                    students.
+                </p>
+
+                <article class="about-info-card">
+                    <div class="about-card-heading">
+                        <span class="about-symbol" aria-hidden="true">◎</span>
+                        <h3>Vision</h3>
+                    </div>
+                    <p>To build a more mindful and sustainable food consumption culture.</p>
+                </article>
+
+                <article class="about-info-card mission-card">
+                    <div class="about-card-heading">
+                        <span class="about-symbol" aria-hidden="true">⚑</span>
+                        <h3>Mission</h3>
+                    </div>
+                    <ul>
+                        <li>Educate about food waste and its impact.</li>
+                        <li>Provide practical and applicable guidance.</li>
+                        <li>Encourage real actions to reduce food waste.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- SDG CONTRIBUTION -->
+        <section class="about-panel sdg-section">
+            <div class="about-section-title">
+                <img class="leaf-mark" src="Assets/Leaf.png" alt="">
+                <h2>Our Contribution to the SDGs</h2>
+            </div>
+
+            <div class="sdg-grid">
+                <article class="sdg-card">
+                    <!-- Ganti .sdg-badge dengan <img src="Assets/sdg-12.png" alt="..."> jika logo resmi SDG sudah ada -->
+                    <div class="sdg-badge" style="--sdg: #BF8B2E"><b>12</b>Responsible Consumption and Production</div>
+                    <p>Our main focus is encouraging more responsible and sustainable food use.</p>
+                </article>
+                <article class="sdg-card">
+                    <!-- Ganti .sdg-badge dengan <img src="Assets/sdg-2.png" alt="..."> jika logo resmi SDG sudah ada -->
+                    <div class="sdg-badge" style="--sdg: #DDA63A"><b>2</b>Zero Hunger</div>
+                    <p>By helping reduce edible food waste and supporting food availability.</p>
+                </article>
+                <article class="sdg-card">
+                    <!-- Ganti .sdg-badge dengan <img src="Assets/sdg-13.png" alt="..."> jika logo resmi SDG sudah ada -->
+                    <div class="sdg-badge" style="--sdg: #407F46"><b>13</b>Climate Action</div>
+                    <p>By minimizing food waste, we also help lower greenhouse gas emissions.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- FUTURE FEATURES -->
+        <section class="about-panel future-section">
+            <div class="about-section-title">
+                <img class="leaf-mark" src="Assets/Leaf.png" alt="">
+                <h2>The Future of FoodRescue</h2>
+            </div>
+
+            <div class="future-grid">
+                <p class="future-description">
+                    FoodRescue will continue to grow into a more comprehensive
+                    platform that makes it easier to share and distribute
+                    surplus food.
+                </p>
+
+                <article class="future-feature-card">
+                    <span class="future-feature-icon" aria-hidden="true">⌖</span>
+                    <h3>Find Food</h3>
+                    <span class="coming-soon-label">Coming Soon</span>
+                </article>
+
+                <article class="future-feature-card">
+                    <span class="future-feature-icon" aria-hidden="true">▱</span>
+                    <h3>Donate Food</h3>
+                    <span class="coming-soon-label">Coming Soon</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- NOTE -->
+        <aside class="platform-notice">
+            <span class="notice-symbol" aria-hidden="true">i</span>
+            <p>
+                <strong>Note:</strong> The current FoodRescue website is an
+                educational platform, not an active food donation marketplace.
+            </p>
+        </aside>
+    </main>
+
+    <!-- FOOTER (sama di semua halaman) -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="Home.html" class="footer-logo">FoodRescue</a>
+                <p>Rethink food. Reduce waste.</p>
+            </div>
+
+            <nav class="footer-navigation" aria-label="Footer navigation">
+                <a href="Home.html">Home</a>
+                <a href="FoodWaste.html">Food Waste</a>
+                <a href="Guide.html">Guide</a>
+                <a href="TakeAction.html">Take Action</a>
+                <a href="About.html">About</a>
+            </nav>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 FoodRescue</p>
+            <p>An educational initiative for sustainable food consumption.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

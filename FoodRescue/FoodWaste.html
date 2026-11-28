@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodRescue - Food Waste</title>
+
+    <!-- Font: Gloock (judul) + Poppins (isi) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Global.css">
+</head>
+<body>
+
+    <!-- HEADER (sama di semua halaman) -->
+    <header class="site-header">
+        <a class="site-brand" href="Home.html" aria-label="FoodRescue home">
+            <img src="Assets/Logo.png" alt="FoodRescue">
+        </a>
+
+        <nav class="site-navigation" aria-label="Main navigation">
+            <a href="Home.html">Home</a>
+            <a href="FoodWaste.html" class="is-active" aria-current="page">Food Waste</a>
+            <a href="Guide.html">Guide</a>
+            <a href="TakeAction.html">Take Action</a>
+            <a href="About.html">About</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="FW-atas">
+        <div class="FW-hero">
+            <div class="FW-hero-text">
+                <h1>The Hidden Problem on <span>Our Plate</span></h1>
+
+                <p>
+                    <strong>Food Waste</strong> is food that is still safe to eat
+                    but is not consumed and ends up being discarded.
+                </p>
+            </div>
+        </div>
+
+        <div class="FW-hero-image">
+            <img src="Assets/fw-piring.png" alt="A plate with leftover food">
+        </div>
+    </section>
+
+    <main>
+        <!-- CAUSES -->
+        <section class="FW-causes">
+            <div class="FW-section-heading">
+                <img src="Assets/Leaf.png" alt="" class="FW-leaf">
+
+                <div>
+                    <h2>What Causes Food Waste?</h2>
+                    <p>Food waste can happen at many stages, including our daily lives</p>
+                </div>
+            </div>
+
+            <div class="FW-cause-cards">
+                <article class="FW-cause-card">
+                    <img src="Assets/fw-belanja makanan.png" alt="Groceries">
+                    <h3>Overbuying</h3>
+                    <p>Buying more food than needed.</p>
+                </article>
+
+                <article class="FW-cause-card">
+                    <img src="Assets/fw-roti.png" alt="Spoiled bread">
+                    <h3>Improper storage</h3>
+                    <p>Food spoils faster due to incorrect storage.</p>
+                </article>
+
+                <article class="FW-cause-card">
+                    <img src="Assets/fw-makanan nampan.png" alt="A large portion of food">
+                    <h3>Large Portion</h3>
+                    <p>Serving more food than we can finish.</p>
+                </article>
+
+                <article class="FW-cause-card">
+                    <img src="Assets/fw-kalender.png" alt="A meal planning calendar">
+                    <h3>Low Planning</h3>
+                    <p>Not planning meals or food usage.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- IMPACT -->
+        <section class="FW-impact">
+            <div class="FW-section-heading FW-impact-heading">
+                <img src="Assets/Leaf.png" alt="" class="FW-leaf">
+                <h2>The Impact of Food Waste</h2>
+            </div>
+
+            <div class="FW-impact-list">
+                <article class="FW-impact-row">
+                    <img src="Assets/fw-buah.jpeg" alt="Discarded fruits and vegetables">
+
+                    <div class="FW-impact-text">
+                        <h3>Environmental</h3>
+                        <p>Increases greenhouse gas emissions and puts more pressure on natural resources.</p>
+                    </div>
+                </article>
+
+                <article class="FW-impact-row FW-impact-reverse">
+                    <div class="FW-impact-text">
+                        <h3>Economic</h3>
+                        <p>Results in a loss of money, from food that is never consumed.</p>
+                    </div>
+
+                    <img src="Assets/fw-sayuran.jpeg" alt="Discarded food scraps">
+                </article>
+
+                <article class="FW-impact-row FW-social">
+                    <img src="Assets/fw-makanan.jpeg" alt="Sharing food">
+
+                    <div class="FW-impact-text">
+                        <h3>Social</h3>
+                        <p>Contributes to food insecurity, while many people lack adequate food access.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <div class="FW-forest">
+        <img src="Assets/fw-pohon.png" alt="">
+    </div>
+
+    <!-- FOOTER (sama di semua halaman) -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="Home.html" class="footer-logo">FoodRescue</a>
+                <p>Rethink food. Reduce waste.</p>
+            </div>
+
+            <nav class="footer-navigation" aria-label="Footer navigation">
+                <a href="Home.html">Home</a>
+                <a href="FoodWaste.html">Food Waste</a>
+                <a href="Guide.html">Guide</a>
+                <a href="TakeAction.html">Take Action</a>
+                <a href="About.html">About</a>
+            </nav>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 FoodRescue</p>
+            <p>An educational initiative for sustainable food consumption.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
