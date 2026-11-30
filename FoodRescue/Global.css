@@ -405,6 +405,15 @@ main {
     font-size: 18px;
 }
 
+.benefit .benefit-icon {
+    display: block;
+    width: auto;
+    height: 52px;
+    margin: 0 auto 8px;
+    mix-blend-mode: normal;
+}
+
+
 /* ---------- FOOD TIPS ---------- */
 .tips {
     display: grid;
