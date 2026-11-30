@@ -1329,8 +1329,8 @@ main {
     text-align: left;
 }
 
-/* pengganti sementara logo SDG resmi */
 .sdg-badge {
+    <img src="Assets/sdg-12.png" alt="SDG12">
     display: flex;
     flex-direction: column;
     align-items: center;
