@@ -802,6 +802,7 @@ main {
     object-fit: contain;
     object-position: right center;
     mix-blend-mode: multiply; /* sisi putih PNG buah menyatu dengan latar hero */
+   padding: 0 100px;
 }
 
 /* ---------- DAFTAR KARTU ---------- */
