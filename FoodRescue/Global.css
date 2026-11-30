@@ -802,7 +802,7 @@ main {
     object-fit: contain;
     object-position: right center;
     mix-blend-mode: multiply; /* sisi putih PNG buah menyatu dengan latar hero */
-    padding: 0px 100px;
+    /* padding: 0px 100px; */
 }
 
 /* ---------- DAFTAR KARTU ---------- */
@@ -873,6 +873,7 @@ main {
         top: auto;
         width: 100%;
         height: 250px;
+        padding: 0px 100px;
     }
 
     .guide-hero .Tengah-text p {
