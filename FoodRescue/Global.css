@@ -789,9 +789,9 @@ main {
 .guide-fruit {
     position: absolute;
     z-index: 1;
-    top: 95px;
+    top: 1px;
     right: 0;
-    bottom: 20px;
+    bottom: 1px;
     width: 52%;
     pointer-events: none;
 }
