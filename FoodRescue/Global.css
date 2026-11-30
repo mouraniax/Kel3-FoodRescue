@@ -872,7 +872,7 @@ main {
         top: auto;
         width: 100%;
         height: 250px;
-        padding: 0px 20px;
+        background-position: 65% center;
     }
 
     .guide-hero .Tengah-text p {
