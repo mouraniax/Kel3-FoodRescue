@@ -870,7 +870,7 @@ main {
 
     .guide-fruit {
         top: auto;
-        width: 80%;
+        width: 100px;
         height: 80%;
         background-position: 65% center;
     }
