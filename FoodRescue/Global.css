@@ -1182,22 +1182,15 @@ main {
 ===================================================== */
 
 /* ---------- HERO ---------- */
-.about-hero {
+.about-hero{
     position: relative;
     min-height: 440px;
-    padding: 303px max(6%, calc((100% - 1200px) / 2)) 75px; 
+    padding: 135px max(6%, calc((100% - 1200px) / 2)) 75px;
     display: flex;
     align-items: center;
     overflow: hidden;
     isolation: isolate;
     background: var(--hero);
-    margin-top: -168px; 
-}
-
-.site-header {
-    position: relative;   
-    z-index: 100;
-    background: #FFFFFF;
 }
 
 /* lengkung krem di bawah hero */
