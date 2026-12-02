@@ -1,25 +1,4 @@
 /* =====================================================
-   FOODRESCUE - GLOBAL.CSS (satu-satunya file CSS)
-
-   DAFTAR ISI (cari dengan Ctrl+F: tulis nama bagiannya)
-   1. DASAR            -> variabel warna, reset, font, tipografi
-   2. HEADER & FOOTER  -> dipakai SEMUA halaman
-   3. HOME HTML
-   4. FOOD WASTE HTML
-   5. GUIDE HTML
-   6. TAKE ACTION HTML
-   7. ABOUT HTML
-
-   Tiap halaman berisi: hero -> isi halaman -> responsive (HP).
-   Kode antar halaman sengaja tidak digabung supaya mudah
-   dicari dan diubah per halaman.
-
-   Font: Gloock (judul) + Poppins (isi), dipanggil lewat
-   <link> Google Fonts di <head> tiap file HTML.
-===================================================== */
-
-
-/* =====================================================
    1. DASAR
 ===================================================== */
 :root {
