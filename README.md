@@ -41,7 +41,7 @@ Website Food Rescue dikembangkan menggunakan beberapa teknologi berikut:
 
 - **HTML** – Membentuk struktur dan konten halaman website.
 - **CSS** – Mengatur tampilan, tata letak, warna, dan desain website.
-- **Bootstrap** – Membantu pengembangan tampilan antarmuka website (jika digunakan).
+  
 ## Pengembangan Selanjutnya
 
 Pengembangan Food Rescue direncanakan mencakup beberapa peningkatan, yaitu:
