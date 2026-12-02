@@ -2,16 +2,16 @@
 
 **Food Rescue** adalah website edukasi yang bertujuan meningkatkan kesadaran masyarakat mengenai permasalahan limbah makanan (*food waste*). Website ini mengajak pengunjung memahami penyebab dan dampak pemborosan pangan, mempelajari cara mengurangi limbah makanan, serta menerapkan kebiasaan konsumsi yang lebih bijak. Melalui edukasi dan informasi yang disediakan, Food Rescue mendukung upaya menciptakan lingkungan yang lebih berkelanjutan.
 
+## Latar Belakang
+Limbah makanan merupakan salah satu permasalahan lingkungan yang perlu mendapatkan perhatian. Makanan yang terbuang tidak hanya menyebabkan pemborosan sumber daya, tetapi juga dapat memberikan dampak negatif terhadap lingkungan.
+
+Oleh karena itu, Food Rescue dikembangkan sebagai media edukasi berbasis website untuk memberikan informasi dan meningkatkan kepedulian masyarakat mengenai pentingnya mengurangi limbah makanan.
+
 ## Tentang Food Rescue
 
 Food Rescue dikembangkan sebagai platform edukasi berbasis web yang berfokus pada peningkatan kepedulian masyarakat terhadap limbah makanan. Website ini memiliki tujuan untuk memberikan informasi yang mudah dipahami serta mendorong perubahan kebiasaan dalam mengelola makanan sehari-hari.
 
 Visi Food Rescue adalah mendukung terciptanya lingkungan yang lebih berkelanjutan melalui pengurangan limbah makanan. Misinya diwujudkan melalui edukasi, penyediaan panduan praktis, dan ajakan kepada masyarakat untuk mengambil tindakan nyata dalam mengurangi pemborosan pangan.
-
-## Latar Belakang
-Limbah makanan merupakan salah satu permasalahan lingkungan yang perlu mendapatkan perhatian. Makanan yang terbuang tidak hanya menyebabkan pemborosan sumber daya, tetapi juga dapat memberikan dampak negatif terhadap lingkungan.
-
-Oleh karena itu, Food Rescue dikembangkan sebagai media edukasi berbasis website untuk memberikan informasi dan meningkatkan kepedulian masyarakat mengenai pentingnya mengurangi limbah makanan.
 
 ## Home
 
